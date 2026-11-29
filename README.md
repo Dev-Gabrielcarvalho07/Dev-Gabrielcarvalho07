@@ -21,13 +21,13 @@
 <!-- ======================= TECH STACK ======================= -->
 <div align="center">
 
-##  ┃ TECH STACK
+##   TECH STACK
 
 <p>
   <img src="https://skillicons.dev/icons?i=java,spring,postgres,js,react,html,css&theme=dark" alt="tech stack"/>
 <p> 
   
-##  | FERRAMENTAS
+##   FERRAMENTAS
 <p> 
   <img src="https://skillicons.dev/icons?i=idea,vscode,git,github&theme=dark" alt="ferramentas"/>
 </p>
@@ -39,7 +39,7 @@
 <!-- ======================= PROJETOS EM CARDS ======================= -->
 <div align="center">
 
-##  ┃ PROJETOS EM DESTAQUE
+##   PROJETOS EM DESTAQUE
 
 <table>
 <tr>
@@ -70,7 +70,7 @@
 <!-- ======================= GITHUB STATS ======================= -->
 <div align="center">
 
-## `04` ┃ MÉTRICAS DO SISTEMA
+##  MÉTRICAS DO SISTEMA
 
 <img src="https://streak-stats.demolab.com?user=Dev-Gabrielcarvalho07&hide_border=true&background=1c2541&stroke=5bc0be&ring=6fffe9&fire=6fffe9&currStreakLabel=6fffe9&sideLabels=c5f6fa&currStreakNum=e0fbfc&sideNums=e0fbfc&dates=8395a7" alt="streak"/>
 
@@ -83,7 +83,7 @@
 <!-- ======================= SNAKE ANIMATION ======================= -->
 <div align="center">
 
-## `05` ┃ CONTRIBUTION SNAKE
+##  CONTRIBUTION SNAKE
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-Gabrielcarvalho07/Dev-Gabrielcarvalho07/output/github-contribution-grid-snake-dark.svg" />
@@ -100,7 +100,7 @@
 <!-- ======================= REDES SOCIAIS ======================= -->
 <div align="center">
 
-## `06` ┃ CANAIS DE CONEXÃO
+##  CANAIS DE CONEXÃO
 
 <p align="center">
   <a href="https://www.linkedin.com/in/">
