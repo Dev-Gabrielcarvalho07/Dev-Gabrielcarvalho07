@@ -21,13 +21,13 @@
 <!-- ======================= TECH STACK ======================= -->
 <div align="center">
 
-## `01` ┃ TECH STACK
+##  ┃ TECH STACK
 
 <p>
   <img src="https://skillicons.dev/icons?i=java,spring,postgres,js,react,html,css&theme=dark" alt="tech stack"/>
 <p> 
   
-## `01` | FERRAMENTAS
+##  | FERRAMENTAS
 <p> 
   <img src="https://skillicons.dev/icons?i=idea,vscode,git,github&theme=dark" alt="ferramentas"/>
 </p>
@@ -39,7 +39,7 @@
 <!-- ======================= PROJETOS EM CARDS ======================= -->
 <div align="center">
 
-## `03` ┃ PROJETOS EM DESTAQUE
+##  ┃ PROJETOS EM DESTAQUE
 
 <table>
 <tr>
